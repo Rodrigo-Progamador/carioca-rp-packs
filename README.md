@@ -5,22 +5,22 @@ download obrigatório ao entrar no jogo. O APK é leve (sem os assets da
 cidade); ao abrir, o jogo baixa daqui, salva no celular e só então monta
 o mundo.
 
-## Pacotes da v1.1.0
+## Pacotes da v1.2.0
 
 | Pacote | Conteúdo | Tamanho do `.pck` |
 |---|---|---|
-| `cidade.pck` | prédios, ruas, favela, porto, estação, carros, texturas, interface | 10.841.088 bytes |
-| `skins.pck` | personagem do jogador e NPC feminina | 4.005.824 bytes |
-| `animacoes.pck` | animações extras (acenar, telefone, emotes) | 132.288 bytes |
-| `audios.pck` | mar, rua, trem, buzina, passos e cliques | 615.296 bytes |
+| `cidade.pck` | prédios, ruas, favela, porto, estação, carros, texturas, interface | 13.718.224 bytes |
+| `skins.pck` | personagem do jogador e NPC feminina | 4.006.496 bytes |
+| `animacoes.pck` | animações extras (acenar, telefone, emotes) | 132.960 bytes |
+| `audios.pck` | mar, rua, trem, buzina, passos e cliques | 615.968 bytes |
 
-Total: cerca de **15,6 MB** de pacotes.
+Total: cerca de **18,5 MB** de pacotes.
 
 ## Por que arquivos `.b64` em partes?
 
 A integração do GitHub usada pelo Muse não cria Release nem anexa
 arquivo binário. Então cada `.pck` foi dividido em partes de texto
-base64 em `packs/` (ex.: `cidade.pck.b64.001` … `cidade.pck.b64.008`).
+base64 em `packs/` (ex.: `cidade.pck.b64.013` … `cidade.pck.b64.013`).
 O jogo baixa as partes listadas no `manifest.json`, decodifica, monta o
 `.pck` em `user://packs/` (pasta do próprio app, sem pedir acesso total
 ao celular) e carrega com `ProjectSettings.load_resource_pack`.
