@@ -1,0 +1,65 @@
+{
+  "game": "Carioca RP",
+  "version": "1.1.0",
+  "base_url": "https://raw.githubusercontent.com/Rodrigo-Progamador/carioca-rp-packs/main/packs",
+  "note": "Pacotes .pck divididos em partes de texto base64 (packs/*.pck.b64.NNN) porque a integração do GitHub não cria Release nem anexa binário. O jogo baixa as partes, decodifica, monta o .pck em user://packs/ e carrega com load_resource_pack. Quando houver Release, trocar base_url para a URL da Release e remover parts/encoding.",
+  "packages": [
+    {
+      "name": "cidade",
+      "file": "cidade.pck",
+      "version": "1.1.0",
+      "required": true,
+      "size": 10841088,
+      "sha256": "6c6d4c09d70c0be8ff5c2fd49e8cca8b557640ef7e03351fc5ea5a5bbdbc484f",
+      "encoding": "base64-parts",
+      "parts": [
+        "cidade.pck.b64.001",
+        "cidade.pck.b64.002",
+        "cidade.pck.b64.003",
+        "cidade.pck.b64.004",
+        "cidade.pck.b64.005",
+        "cidade.pck.b64.006",
+        "cidade.pck.b64.007",
+        "cidade.pck.b64.008"
+      ]
+    },
+    {
+      "name": "skins",
+      "file": "skins.pck",
+      "version": "1.1.0",
+      "required": true,
+      "size": 4005824,
+      "sha256": "d9111ab1b723b1f435bb8703e0c8715eb7e657d5f76ac5bc9e3ed1fdc22127fa",
+      "encoding": "base64-parts",
+      "parts": [
+        "skins.pck.b64.001",
+        "skins.pck.b64.002",
+        "skins.pck.b64.003"
+      ]
+    },
+    {
+      "name": "animacoes",
+      "file": "animacoes.pck",
+      "version": "1.1.0",
+      "required": true,
+      "size": 132288,
+      "sha256": "5f6e9b1b91c050c24fd1cbbe960acf6d8dba4282ead4fb67b3927f57b87dde55",
+      "encoding": "base64-parts",
+      "parts": [
+        "animacoes.pck.b64.001"
+      ]
+    },
+    {
+      "name": "audios",
+      "file": "audios.pck",
+      "version": "1.1.0",
+      "required": false,
+      "size": 615296,
+      "sha256": "77486020260180c67acfdd34f1e151501dd7aa239a1f7c7f60c9580288bce496",
+      "encoding": "base64-parts",
+      "parts": [
+        "audios.pck.b64.001"
+      ]
+    }
+  ]
+}
