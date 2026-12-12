@@ -1,0 +1,10 @@
+# Config do Supabase CLI (ainda nao deployado).
+# project_id e o ref publico do projeto.
+project_id = "svvuxochrdfdpaeqpzcm"
+
+# A rota /health e publica (auth: "none" no handler), entao a checagem
+# de JWT da plataforma precisa ficar desligada para esta funcao.
+# A rota /profile continua protegida pelo auth: "user" do handler,
+# que valida o JWT do jogador antes de rodar.
+[functions.health-profile]
+verify_jwt = false
